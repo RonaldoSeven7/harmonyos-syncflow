@@ -1,0 +1,20 @@
+# HarmonyOS / DevEco Studio
+oh_modules/
+.hvigor/
+.idea/
+.preview/
+build/
+local.properties
+*.har
+*.hap
+*.hsp
+*.app
+*.log
+
+# AI IDE rules
+.cursor/
+.cursorrules
+
+# OS
+.DS_Store
+Thumbs.db

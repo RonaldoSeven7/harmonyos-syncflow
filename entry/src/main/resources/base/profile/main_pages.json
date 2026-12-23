@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Auth",
+    "pages/MainPage",
+    "pages/work/AttendancePage",
+    "pages/work/ApprovalPage",
+    "pages/work/ReportPage",
+    "pages/work/MeetingPage",
+    "pages/work/ReimbursementPage"
+  ]
+}
