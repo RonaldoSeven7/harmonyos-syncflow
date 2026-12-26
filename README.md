@@ -69,3 +69,7 @@ node "<DEVECO_HOME>\tools\hvigor\bin\hvigorw.js" assembleHap --mode module -p pr
 - **第三方依赖**：HarmonyOS 官方 SDK/Kits 及 ohpm 测试依赖（`@ohos/hypium`、`@ohos/hamock`），仓库不含第三方源码。
 - **品牌脱敏**：`bundleName` 已脱敏为 `com.example.syncflow`，UI 中原占位组织名已统一替换为 `SyncFlow 演示组织`。
 - **许可证状态**：待本人最终确认授权方式后补充 `LICENSE` 文件。
+
+## English Overview
+
+**SyncFlow** (`v0.1.0-alpha`) is a HarmonyOS ArkTS collaboration workspace UI & Kit prototype (~2.96k SLOC). It runs in a **no-password local demo mode** (no credentials or tokens collected/stored) and has passed a debug `hvigorw assembleHap` build (`0 errors`, `24 deprecation warnings`). Screenshots from DevEco Studio previewer/emulator are listed as pending display assets.
